@@ -14,9 +14,9 @@
       <FooterLink href="/Guide">Guide</FooterLink>
       <FooterLink href="/animator">animator</FooterLink>
       <FooterLink href="/animations">animations</FooterLink>
-      <FooterLink href="https://svelte-animated-icons.codewithshin.com/" target="_blank"
-        >Animated icons</FooterLink
-      >
+      <FooterLink href="https://svelte-animated-icons.codewithshin.com/" target="_blank">
+        Animated icons
+      </FooterLink>
     </FooterLinkGroup>
   </div>
 </Footer>

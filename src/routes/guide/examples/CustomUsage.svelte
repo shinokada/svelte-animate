@@ -10,9 +10,9 @@
   delay={1000}
   repeat="2"
 >
-  <P class="border border-gray-200 p-2"
-    >Click me! I will fade in from left and fade out right and repeat twice</P
-  >
+  <P class="border border-gray-200 p-2">
+    Click me! I will fade in from left and fade out right and repeat twice
+  </P>
 </Animate>
 
 <Animate animations={['zoomInDown', 'zoomOut']} duration={2000} repeat="1" hideEnd={true}>

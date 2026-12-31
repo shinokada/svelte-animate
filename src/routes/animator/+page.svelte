@@ -36,12 +36,13 @@
 
 <div class="mx-auto max-w-4xl p-4">
   <h1>Animator</h1>
-  <P
-    >If you want to add your animation, please add it to <A
+  <P>
+    If you want to add your animation, please add it to <A
       href="https://github.com/shinokada/svelte-animate/tree/main/src/routes/animator/examples"
-      >animator.ts</A
-    > and create a PR.</P
-  >
+    >
+      animator.ts
+    </A> and create a PR.
+  </P>
   <CodeWrapper>
     <div class="mb-12 flex flex-wrap">
       <Label class="mb-4 w-full font-bold">Examples</Label>
@@ -51,8 +52,10 @@
           onclick={() => codeBlock.close()}
           name="block_style"
           bind:group={selectedExample}
-          value={style.name}>{style.name}</Radio
+          value={style.name}
         >
+          {style.name}
+        </Radio>
       {/each}
     </div>
     <SelectedComponent />

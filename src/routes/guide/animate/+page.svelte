@@ -234,8 +234,10 @@
       <p class="text-center text-gray-600">
         MIT License | Powered by <a
           href="https://animate.style/"
-          class="text-blue-600 hover:underline">Animate.css</a
+          class="text-blue-600 hover:underline"
         >
+          Animate.css
+        </a>
       </p>
     </footer>
   </div>

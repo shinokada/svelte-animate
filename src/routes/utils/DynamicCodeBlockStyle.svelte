@@ -1,8 +1,10 @@
 <script lang="ts">
-  import { browser } from '$app/environment';
+  import { browser } from '$app/env';
+
   interface Props {
     class?: string;
   }
+
   let { class: className }: Props = $props();
   const stylesImport = import.meta.glob('./highlight/styles/*.css');
   /*eslint no-undef: "off"*/

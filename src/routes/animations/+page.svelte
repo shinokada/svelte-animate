@@ -27,12 +27,13 @@
 
 <div class="container mx-auto max-w-2xl p-6">
   <h1 class="mb-6 text-center text-3xl font-bold">Predefined Animation</h1>
-  <P space="wide"
-    >If you want to add your animation, please add it to <A
+  <P space="wide">
+    If you want to add your animation, please add it to <A
       href="https://github.com/shinokada/svelte-animate/blob/main/src/lib/predefined.ts"
-      >predefined.ts</A
-    > and create a PR.</P
-  >
+    >
+      predefined.ts
+    </A> and create a PR.
+  </P>
   <div class="mb-6">
     <label for="animation-category" class="mb-2 block font-semibold dark:text-white">
       Select Animation Category

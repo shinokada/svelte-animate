@@ -95,8 +95,10 @@
       <P space="wider" class="text-lg text-gray-700">
         Svelte Animate is a lightweight Svelte component that brings <A
           href="https://animate.style/"
-          target="_blank">Animate.css</A
-        > into your app with extra power and accessibility. It goes beyond standard Svelte transitions
+          target="_blank"
+        >
+          Animate.css
+        </A> into your app with extra power and accessibility. It goes beyond standard Svelte transitions
         with sequential effects, flexible triggers, motion preferences, and fine-grained timing control—all
         while staying simple to use.
       </P>

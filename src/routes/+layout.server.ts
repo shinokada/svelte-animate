@@ -1,5 +1,5 @@
 import type { MetaProps } from 'runes-meta-tags';
-import { ANALYTICS_ID_APP_TWO } from '$env/static/private';
+import { ANALYTICS_ID_APP_TWO } from '$app/env/private';
 
 const title = 'Svelte Animate';
 const description =

@@ -47,8 +47,9 @@
   <NavBrand href="/">
     <span
       class="text-primary-900 dark:text-primary-500 self-center text-2xl font-semibold whitespace-nowrap lg:text-3xl"
-      >Svelte Animate</span
     >
+      Svelte Animate
+    </span>
   </NavBrand>
   <div class="flex justify-end lg:order-2">
     <NavHamburger class="order-3" />
@@ -80,9 +81,9 @@
     <NavLi href="/guide">Guide</NavLi>
     <NavLi href="/animator">Animator</NavLi>
     <NavLi href="/animations">Animations</NavLi>
-    <NavLi href="https://svelte-animated-icons.codewithshin.com/" target="_blank"
-      >Animated icons</NavLi
-    >
+    <NavLi href="https://svelte-animated-icons.codewithshin.com/" target="_blank">
+      Animated icons
+    </NavLi>
   </NavUl>
 </Navbar>
 
