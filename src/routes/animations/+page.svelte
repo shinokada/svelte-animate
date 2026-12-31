@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Animate, predefined, type AnimationConfig } from '$lib';
+  import { Animate, predefined, type AnimationConfig } from '#lib';
   import CodeWrapper from '../utils/CodeWrapper.svelte';
   // import HighlightCompo from '../utils/HighlightCompo.svelte';
   import { A, P } from 'flowbite-svelte';

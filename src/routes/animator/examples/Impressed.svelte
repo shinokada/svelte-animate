@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Animator } from '$lib';
+  import { Animator } from '#lib';
 </script>
 
 <div class="mx-auto max-w-6xl">

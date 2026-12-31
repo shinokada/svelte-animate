@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Animate } from '$lib';
+  import { Animate } from '#lib';
 </script>
 
 <div class="mx-auto flex h-96 max-w-5xl flex-col items-center justify-center overflow-hidden">

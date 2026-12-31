@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { type AnimationType, type AutoTriggerType, type RepeatType, Animate } from '$lib';
+  import { type AnimationType, type AutoTriggerType, type RepeatType, Animate } from '#lib';
   import { Input, Select, Label, Checkbox } from 'flowbite-svelte';
   import DynamicCodeBlockHighlight from './utils/DynamicCodeBlockHighlight.svelte';
   import { isGeneratedCodeOverflow } from './utils/helper.ts';

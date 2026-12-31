@@ -117,5 +117,9 @@
   },
   "dependencies": {
     "animate.css": "^4.1.1"
+  },
+  "imports": {
+    "#lib": "./src/lib/index.js",
+    "#lib/*": "./src/lib/*"
   }
 }

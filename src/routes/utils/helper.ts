@@ -1,6 +1,6 @@
 import type { Component } from 'svelte';
 import { type ListType, CogOutline, BadgeCheckOutline } from 'runes-webkit';
-import type { AnimationType } from '$lib';
+import type { AnimationType } from '#lib';
 
 export const newSidebarList: ListType[] = [
   {
