@@ -1,6 +1,6 @@
 <script lang="ts">
   import 'animate.css';
-  import type { AnimationProps as Props, AnimationType, AnimationConfig } from './types.ts';
+  import type { AnimationProps as Props, AnimationType, AnimationConfig } from './types.js';
 
   // State for reduced motion preference (SSR-safe)
   let prefersReducedMotion = $state(false);

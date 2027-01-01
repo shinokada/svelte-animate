@@ -1,4 +1,4 @@
-import type { AnimationConfig } from './types.ts';
+import type { AnimationConfig } from './types.js';
 
 export const predefined = {
   // Emotional Journey
