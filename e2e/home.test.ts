@@ -8,7 +8,6 @@ const keywords =
 const imgUrl = 'https://open-graph-vercel.vercel.app/api/svelte-animate';
 
 test.beforeEach(async ({ page }) => {
-  console.log(`Running ${test.info().title}`);
   await page.goto('/');
 });
 

@@ -59,8 +59,7 @@
 <div class={base({ className })}>
   <div class="relative">
     <div
-      class="overflow-hidden {showExpandButton ? 'pb-8' : ''}"
-      class:max-h-56={!expand}
+      class={['overflow-hidden', showExpandButton && 'pb-8', !expand && 'max-h-56']}
       tabindex="-1"
     >
       {#if copiedStatus}

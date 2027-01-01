@@ -1,0 +1,6 @@
+packages:
+  - '.'
+
+minimumReleaseAgeExclude:
+  - runes-meta-tags@0.6.0
+  - runes-webkit@0.13.0
