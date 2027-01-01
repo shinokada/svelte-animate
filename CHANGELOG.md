@@ -1,5 +1,11 @@
 # svelte-animate
 
+## 0.6.3
+
+### Patch Changes
+
+- Fix broken imports in the published package (.ts paths now point to .js).
+
 ## 0.6.2
 
 ### Patch Changes
